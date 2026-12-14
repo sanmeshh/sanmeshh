@@ -11,6 +11,11 @@ width="800" height="240" viewBox="0 0 800 240">
 <rect width="800" height="240" rx="18" fill="url(#sky)"/>
 
 
+<circle cx="80" cy="70" r="23" fill="#478C51"/>
+<circle cx="105" cy="53" r="29" fill="#559D5C"/>
+<circle cx="710" cy="66" r="29" fill="#478C51"/>
+<circle cx="745" cy="79" r="22" fill="#559D5C"/>
+
 
 <!-- Forest trees -->
 <path d="M45 240 L65 100 L85 240 Z" fill="#17452F"/>
@@ -79,7 +84,7 @@ width="800" height="240" viewBox="0 0 800 240">
 <text x="400" y="225" text-anchor="middle"
       fill="#E8F5D7" font-size="12"
       font-family="Verdana">
-  GROWN BIRD • 88 CONTRIBUTIONS THIS YEAR
+  GROWN BIRD • 100 CONTRIBUTIONS THIS YEAR
 </text>
 
 </svg>
